@@ -1,0 +1,8 @@
+.env
+.env.*
+data/
+*.db
+*.sqlite*
+__pycache__/
+node_modules/
+dist/
